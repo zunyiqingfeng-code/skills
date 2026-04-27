@@ -1,0 +1,29 @@
+{
+  "name": "cad-mcp-skill",
+  "version": "1.0.0",
+  "description": "CAD-MCP automation skill for Claude CLI and other AI tools",
+  "main": "install.js",
+  "bin": {
+    "cad-mcp-skill": "./install.js"
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "keywords": [
+    "cad",
+    "autocad",
+    "automation",
+    "mcp",
+    "claude",
+    "skill",
+    "ai",
+    "2d-cad"
+  ],
+  "author": "daobataotie",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daobataotie/CAD-MCP.git"
+  },
+  "homepage": "https://github.com/daobataotie/CAD-MCP#readme"
+}

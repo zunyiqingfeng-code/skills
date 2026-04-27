@@ -1,0 +1,71 @@
+{
+  "title": "基于深度学习的图像分类算法研究",
+  "author": "李四",
+  "school": "某某大学",
+  "major": "计算机科学与技术",
+  "advisor": "王教授",
+  "year": "2026",
+  "abstract_zh": "本文研究了基于深度学习的图像分类问题。首先分析了传统图像分类方法的局限性，然后提出了基于卷积神经网络的改进算法。实验结果表明，该算法在CIFAR-10数据集上达到了95.2%的准确率，相比传统方法提升了8.7%。本文的研究成果对计算机视觉领域具有重要的理论价值和实践意义。",
+  "keywords_zh": ["深度学习", "图像分类", "卷积神经网络", "计算机视觉", "CIFAR-10"],
+  "abstract_en": "This paper studies the problem of image classification based on deep learning. First, we analyze the limitations of traditional image classification methods, then propose an improved algorithm based on convolutional neural networks. Experimental results show that the algorithm achieves 95.2% accuracy on the CIFAR-10 dataset, which is 8.7% higher than traditional methods. The research results of this paper have important theoretical value and practical significance in the field of computer vision.",
+  "keywords_en": ["deep learning", "image classification", "convolutional neural network", "computer vision", "CIFAR-10"],
+  "chapters": [
+    {
+      "title": "第一章 绪论",
+      "sections": [
+        {
+          "title": "1.1 研究背景与意义",
+          "content": "随着人工智能技术的快速发展，图像分类作为计算机视觉的基础任务，在医疗影像分析、自动驾驶、安防监控等领域有着广泛的应用。深度学习技术的出现极大地推动了图像分类性能的提升，但如何进一步提高分类精度和效率仍是当前研究的热点问题。",
+          "subsections": []
+        },
+        {
+          "title": "1.2 国内外研究现状",
+          "content": "国内外学者在图像分类领域开展了大量研究。国内研究主要集中在卷积神经网络的结构优化和训练策略改进方面，如清华大学的ResNet变体、北京大学的注意力机制研究等。国外研究则更加注重理论创新和实际应用，如Google的Inception系列、Facebook的Detectron框架等。",
+          "subsections": []
+        },
+        {
+          "title": "1.3 本文主要工作",
+          "content": "本文的主要研究工作包括：1) 分析现有图像分类算法的优缺点；2) 提出基于多尺度特征融合的改进算法；3) 在多个公开数据集上进行实验验证；4) 对比分析算法性能。",
+          "subsections": []
+        },
+        {
+          "title": "1.4 论文结构安排",
+          "content": "全文共分五章，各章节安排如下：第一章绪论；第二章相关理论基础；第三章算法设计与实现；第四章实验验证与分析；第五章总结与展望。",
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "title": "第二章 相关理论基础",
+      "sections": [
+        {
+          "title": "2.1 卷积神经网络基础",
+          "content": "卷积神经网络是深度学习的核心模型之一，其基本结构包括卷积层、池化层和全连接层。卷积层通过卷积核提取图像局部特征，池化层通过下采样减少特征维度，全连接层则用于最终分类决策。",
+          "subsections": []
+        },
+        {
+          "title": "2.2 经典图像分类模型",
+          "content": "经典的图像分类模型包括LeNet、AlexNet、VGG、GoogLeNet、ResNet等。其中，ResNet通过残差连接解决了深层网络梯度消失问题，成为当前图像分类任务的主流模型。",
+          "subsections": []
+        },
+        {
+          "title": "2.3 图像分类评估指标",
+          "content": "图像分类的主要评估指标包括准确率、精确率、召回率、F1值等。准确率是最常用的评估指标，表示正确分类的样本占总样本的比例。",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "references": [
+    "[1] Krizhevsky, A., Sutskever, I., Hinton, G. E. ImageNet classification with deep convolutional neural networks[J]. Communications of the ACM, 2017, 60(6): 84-90.",
+    "[2] He, K., Zhang, X., Ren, S., Sun, J. Deep residual learning for image recognition[C]//Proceedings of the IEEE conference on computer vision and pattern recognition. 2016: 770-778.",
+    "[3] Simonyan, K., Zisserman, A. Very deep convolutional networks for large-scale image recognition[J]. arXiv preprint arXiv:1409.1556, 2014.",
+    "[4] Szegedy, C., Liu, W., Jia, Y., et al. Going deeper with convolutions[C]//Proceedings of the IEEE conference on computer vision and pattern recognition. 2015: 1-9.",
+    "[5] 李飞飞, 张潼. 计算机视觉：算法与应用[M]. 北京: 清华大学出版社, 2021.",
+    "[6] Goodfellow, I., Bengio, Y., Courville, A. Deep learning[M]. MIT press, 2016.",
+    "[7] LeCun, Y., Bottou, L., Bengio, Y., Haffner, P. Gradient-based learning applied to document recognition[J]. Proceedings of the IEEE, 1998, 86(11): 2278-2324.",
+    "[8] Russakovsky, O., Deng, J., Su, H., et al. ImageNet Large Scale Visual Recognition Challenge[J]. International journal of computer vision, 2015, 115(3): 211-252.",
+    "[9] Lin, M., Chen, Q., Yan, S. Network in network[J]. arXiv preprint arXiv:1312.4400, 2013.",
+    "[10] Huang, G., Liu, Z., Van Der Maaten, L., Weinberger, K. Q. Densely connected convolutional networks[C]//Proceedings of the IEEE conference on computer vision and pattern recognition. 2017: 4700-4708."
+  ]
+}

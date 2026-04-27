@@ -1,0 +1,20 @@
+{
+  "test_time": "2026-04-10T11:22:43.300838",
+  "total_tests": 3,
+  "passed_tests": 3,
+  "failed_tests": 0,
+  "results": [
+    {
+      "test_name": "工作流管理器",
+      "passed": true
+    },
+    {
+      "test_name": "模块集成",
+      "passed": true
+    },
+    {
+      "test_name": "CLI接口",
+      "passed": true
+    }
+  ]
+}

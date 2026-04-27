@@ -1,0 +1,23 @@
+# MarkItDown转换技能依赖
+# 基本安装：pip install -r requirements.txt
+
+# 核心依赖
+markitdown[all]>=0.1.0
+
+# 可选依赖（根据需要安装）
+# pip install 'markitdown[pdf]'       # PDF支持
+# pip install 'markitdown[docx]'      # Word支持  
+# pip install 'markitdown[pptx]'      # PowerPoint支持
+# pip install 'markitdown[xlsx]'      # Excel支持
+# pip install 'markitdown[ocr]'       # OCR支持
+# pip install 'markitdown[audio]'     # 音频转录
+# pip install 'markitdown[youtube]'   # YouTube转录
+
+# 常用插件
+# markitdown-ocr>=0.1.0
+
+# 其他工具依赖
+openai>=1.0.0              # LLM图像描述
+python-docx>=0.8.11        # Word文档处理
+pandas>=2.0.0             # Excel数据处理
+Pillow>=10.0.0            # 图片处理
